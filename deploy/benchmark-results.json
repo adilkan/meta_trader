@@ -1,0 +1,180 @@
+[
+  {
+    "run": 1,
+    "records": [
+      {
+        "system": "Linux",
+        "release": "5.15.153.1-microsoft-standard-WSL2",
+        "python": "3.12.3",
+        "start_ms": 1797495300018,
+        "end_ms": 1797495359901,
+        "peak_per_second": 71
+      },
+      {
+        "accounts": 1,
+        "positions_per_account": 3,
+        "ticks": 1749,
+        "evaluations": 1749,
+        "cpu_wall_seconds": 0.0214,
+        "eval_per_second": 81658,
+        "p99_batch_ms": 0.034,
+        "p99_with_queue_ms": 0.034,
+        "worst_with_queue_ms": 0.087,
+        "decisions": {
+          "CLOSE": 146,
+          "HOLD": 1603
+        }
+      },
+      {
+        "accounts": 100,
+        "positions_per_account": 3,
+        "ticks": 1749,
+        "evaluations": 174900,
+        "cpu_wall_seconds": 1.4089,
+        "eval_per_second": 124142,
+        "p99_batch_ms": 1.119,
+        "p99_with_queue_ms": 1.119,
+        "worst_with_queue_ms": 1.609,
+        "decisions": {
+          "CLOSE": 404,
+          "HOLD": 130008,
+          "SELL": 44488
+        }
+      },
+      {
+        "accounts": 500,
+        "positions_per_account": 3,
+        "ticks": 1749,
+        "evaluations": 874500,
+        "cpu_wall_seconds": 7.5065,
+        "eval_per_second": 116500,
+        "p99_batch_ms": 8.118,
+        "p99_with_queue_ms": 8.118,
+        "worst_with_queue_ms": 9.1,
+        "decisions": {
+          "CLOSE": 1796,
+          "HOLD": 648528,
+          "SELL": 224176
+        }
+      }
+    ]
+  },
+  {
+    "run": 1,
+    "records": [
+      {
+        "system": "Linux",
+        "release": "5.15.153.1-microsoft-standard-WSL2",
+        "python": "3.12.3",
+        "start_ms": 1797495300018,
+        "end_ms": 1797495359901,
+        "peak_per_second": 71
+      },
+      {
+        "accounts": 500,
+        "positions_per_account": 6,
+        "ticks": 1749,
+        "evaluations": 874500,
+        "cpu_wall_seconds": 13.7043,
+        "eval_per_second": 63812,
+        "p99_batch_ms": 13.637,
+        "p99_with_queue_ms": 15.232,
+        "worst_with_queue_ms": 25.331,
+        "decisions": {
+          "STOP": 744745,
+          "HOLD": 93471,
+          "CLOSE": 36284
+        }
+      }
+    ]
+  },
+  {
+    "run": 2,
+    "records": [
+      {
+        "system": "Linux",
+        "release": "5.15.153.1-microsoft-standard-WSL2",
+        "python": "3.12.3",
+        "start_ms": 1797495300018,
+        "end_ms": 1797495359901,
+        "peak_per_second": 71
+      },
+      {
+        "accounts": 1,
+        "positions_per_account": 3,
+        "ticks": 1749,
+        "evaluations": 1749,
+        "cpu_wall_seconds": 0.0177,
+        "eval_per_second": 99003,
+        "p99_batch_ms": 0.034,
+        "p99_with_queue_ms": 0.034,
+        "worst_with_queue_ms": 0.102,
+        "decisions": {
+          "CLOSE": 146,
+          "HOLD": 1603
+        }
+      },
+      {
+        "accounts": 100,
+        "positions_per_account": 3,
+        "ticks": 1749,
+        "evaluations": 174900,
+        "cpu_wall_seconds": 1.6156,
+        "eval_per_second": 108257,
+        "p99_batch_ms": 1.49,
+        "p99_with_queue_ms": 1.49,
+        "worst_with_queue_ms": 1.654,
+        "decisions": {
+          "CLOSE": 404,
+          "HOLD": 130008,
+          "SELL": 44488
+        }
+      },
+      {
+        "accounts": 500,
+        "positions_per_account": 3,
+        "ticks": 1749,
+        "evaluations": 874500,
+        "cpu_wall_seconds": 8.1927,
+        "eval_per_second": 106742,
+        "p99_batch_ms": 6.924,
+        "p99_with_queue_ms": 6.997,
+        "worst_with_queue_ms": 12.405,
+        "decisions": {
+          "CLOSE": 1796,
+          "HOLD": 648528,
+          "SELL": 224176
+        }
+      }
+    ]
+  },
+  {
+    "run": 2,
+    "records": [
+      {
+        "system": "Linux",
+        "release": "5.15.153.1-microsoft-standard-WSL2",
+        "python": "3.12.3",
+        "start_ms": 1797495300018,
+        "end_ms": 1797495359901,
+        "peak_per_second": 71
+      },
+      {
+        "accounts": 500,
+        "positions_per_account": 6,
+        "ticks": 1749,
+        "evaluations": 874500,
+        "cpu_wall_seconds": 15.0553,
+        "eval_per_second": 58086,
+        "p99_batch_ms": 11.615,
+        "p99_with_queue_ms": 67.166,
+        "worst_with_queue_ms": 76.403,
+        "decisions": {
+          "STOP": 744745,
+          "HOLD": 93471,
+          "CLOSE": 36284
+        }
+      }
+    ]
+  }
+]

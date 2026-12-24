@@ -1,0 +1,6 @@
+MetaTrader5; sys_platform == "win32"
+numpy>=1.26,<3
+aiogram>=3.20,<4
+psycopg[binary]>=3.2,<4
+SQLAlchemy[asyncio]>=2.0,<3
+python-dotenv>=1,<2
